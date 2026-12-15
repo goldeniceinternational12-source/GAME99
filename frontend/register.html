@@ -1,13 +1,69 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Join GAME99</title><link rel="stylesheet" href="styles.css"></head>
-<body class="auth-page"><main class="auth-wrap"><section class="auth-card">
-<header class="auth-head"><div class="top"><a href="index.html">‹</a><span>🌐 EN</span></div>
-<div class="brand">GAME<span>99</span></div><h1>Create account</h1><p>Join GAME99 and start exploring free demo games.</p></header>
-<div class="auth-content"><form id="registerForm">
-<div class="field"><label>Display name</label><div class="input"><input id="name" required minlength="2" placeholder="Your name"></div></div>
-<div class="field"><label>Email address</label><div class="input"><input id="email" type="email" required placeholder="you@example.com"></div></div>
-<div class="field"><label>Password</label><div class="input"><input id="password" type="password" minlength="8" required placeholder="At least 8 characters"></div></div>
-<div class="field"><label>Confirm password</label><div class="input"><input id="confirm" type="password" required placeholder="Repeat password"></div></div>
-<p id="message" class="message"></p><button class="primary wide">Create account</button></form>
-<p class="register">Already registered? <a href="index.html">Log in</a></p></div></section></main><script src="auth.js"></script></body></html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Join GAME99</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+<main class="auth-wrap">
+    <section class="auth-card">
+        <header class="auth-head">
+            <div class="top">
+                <a href="index.html">‹</a>
+                <span>🌐 EN</span>
+            </div>
+            <div class="brand">GAME<span>99</span></div>
+            <h1>Create account</h1>
+            <p>Join GAME99 and start exploring free demo games.</p>
+        </header>
+
+        <div class="auth-content">
+            <form id="registerForm">
+                <div class="field">
+                    <label>Display name</label>
+                    <div class="input">
+                        <input id="name" type="text" required minlength="2" maxlength="80" placeholder="Your name" autocomplete="name">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Email address</label>
+                    <div class="input">
+                        <input id="email" type="email" required placeholder="you@example.com" autocomplete="email">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Phone number</label>
+                    <div class="input">
+                        <input id="phoneNumber" type="tel" required placeholder="+2348012345678" autocomplete="tel">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Password</label>
+                    <div class="input">
+                        <input id="password" type="password" minlength="8" required placeholder="At least 8 characters" autocomplete="new-password">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Confirm password</label>
+                    <div class="input">
+                        <input id="confirm" type="password" required placeholder="Repeat password" autocomplete="new-password">
+                    </div>
+                </div>
+
+                <p id="message" class="message"></p>
+                <button class="primary wide" type="submit">Create account</button>
+            </form>
+
+            <p class="register">Already registered? <a href="index.html">Log in</a></p>
+        </div>
+    </section>
+</main>
+<script src="auth.js"></script>
+</body>
+</html>
