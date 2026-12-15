@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1769d2">
+  <title>Game99 | Log in</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="login-card" aria-labelledby="page-title">
+      <header class="brand-header">
+        <div class="top-row">
+          <a class="back-link" href="#" aria-label="Go back">‹</a>
+          <button class="language-button" id="languageButton" type="button" aria-label="Language">🌐 <span>EN</span>⌄</button>
+        </div>
+        <a class="brand" href="#" aria-label="Game99 home"><span class="brand-mark">G</span> GAME<span>99</span></a>
+        <h1 id="page-title">Log in</h1>
+        <p>Please log in with your phone number or email.<br>Need help accessing your account? Contact support.</p>
+      </header>
+
+      <div class="form-area">
+        <div class="login-tabs" role="tablist" aria-label="Login method">
+          <button class="tab active" id="phoneTab" type="button" role="tab" aria-selected="true">
+            <span class="tab-icon">▣</span><span>Phone Number</span>
+          </button>
+          <button class="tab" id="emailTab" type="button" role="tab" aria-selected="false">
+            <span class="tab-icon">✉</span><span>Email</span>
+          </button>
+        </div>
+
+        <form id="loginForm" novalidate>
+          <div class="field-group" id="phoneGroup">
+            <label for="phone">Phone number</label>
+            <div class="input-wrap phone-wrap">
+              <span class="field-icon">▣</span>
+              <select id="countryCode" aria-label="Country code">
+                <option value="+234">+234</option>
+                <option value="+1">+1</option>
+                <option value="+44">+44</option>
+                <option value="+91">+91</option>
+              </select>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Please enter your phone number">
+            </div>
+          </div>
+
+          <div class="field-group hidden" id="emailGroup">
+            <label for="email">Email address</label>
+            <div class="input-wrap">
+              <span class="field-icon">✉</span>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="Please enter your email address">
+            </div>
+          </div>
+
+          <div class="field-group password-group">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <span class="field-icon">▣</span>
+              <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Please enter your password">
+              <button class="show-password" id="togglePassword" type="button" aria-label="Show password">◉</button>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="remember"><input type="checkbox" id="remember"> <span>Remember password</span></label>
+            <button class="text-button" id="forgotButton" type="button">Forgot password?</button>
+          </div>
+
+          <p class="form-message" id="formMessage" role="alert" aria-live="polite"></p>
+          <button class="login-button" type="submit">Log in</button>
+        </form>
+
+        <div class="bottom-links">
+          <span>New to Game99?</span>
+          <a href="#" id="registerLink">Create an account</a>
+        </div>
+      </div>
+    </section>
+    <button class="support-button" id="supportButton" type="button" aria-label="Contact customer support">
+      <span>•••</span><small>Support</small>
+    </button>
+  </main>
+
+  <div class="modal-backdrop hidden" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Close">×</button>
+      <h2 id="modalTitle">Account assistance</h2>
+      <p id="modalText">Password recovery and account support will be connected when the backend is implemented.</p>
+      <button class="modal-action" id="modalOk" type="button">Okay</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
