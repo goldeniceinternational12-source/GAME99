@@ -21,7 +21,8 @@ import org.springframework.web.server.ResponseStatusException;
         "http://localhost:5502",
         "http://127.0.0.1:5502",
         "http://localhost:5500",
-        "http://127.0.0.1:5500"
+        "http://127.0.0.1:5500",
+        "https://game99-8bvt3clmb-somtochukwu.vercel.app"
     },
     allowCredentials = "true"
 )
