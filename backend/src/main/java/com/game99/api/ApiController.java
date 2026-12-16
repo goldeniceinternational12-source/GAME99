@@ -265,4 +265,17 @@ public class ApiController {
             "stage", "phase-2-demo"
         );
     }
+
+    @ExceptionHandler(ResponseStatusException.class)
+    public org.springframework.http.ResponseEntity<java.util.Map<String, String>> handleResponseStatusException(
+            ResponseStatusException ex) {
+
+        String message = ex.getReason() != null
+                ? ex.getReason()
+                : "Request failed. Please try again.";
+
+        return org.springframework.http.ResponseEntity
+                .status(ex.getStatusCode())
+                .body(java.util.Map.of("message", message));
+    }
 }
